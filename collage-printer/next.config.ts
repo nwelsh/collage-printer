@@ -5,11 +5,10 @@ const isProd = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
   output: "export",
+  basePath: isProd ? "/collage-printer" : "",
   images: {
     unoptimized: true,
   },
-  basePath: isProd ? "/collage-printer" : "",
-  trailingSlash: true,
 };
 
 export default nextConfig;
